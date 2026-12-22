@@ -1,15 +1,13 @@
-## Summary
-<!-- What changes and why, from the reader's perspective. One or two lines. -->
+## What
+<!-- What changes for someone who uses or maintains this repo. Not a list of files. -->
 
-## Checklist
-- [ ] The title carries `[BT-XXXX]` — the id of **this** change (`type(scope): description [BT-XXXX]`). Linear moves the card to In Review when the PR opens and reopens cards already in Done, so name only the card this PR is about.
-- [ ] The repo's gates are green locally (README → Verify; typically `pnpm lint && pnpm typecheck && pnpm test`, plus `pnpm build` where it exists).
-- [ ] `README.md` still true if setup, commands, branches, environments or deploy changed ([org README standard](https://github.com/batwiseai/batwise-app/blob/develop/docs/standards/readme-standard.md)).
-- [ ] JSDoc header (1–2 lines, WHAT not HOW) on every new `.ts`/`.tsx` file.
-- [ ] `[deploy]` in the title only if this repo deploys from the squash subject (README → Deployment); it goes last.
+## Why
+<!-- The reason for the change. The Linear card goes in the title: `type(scope): description [BT-XXXX]`.
+     Name no other card here: a mention moves that card too. -->
 
-## Related issues
-<!-- BT-XXXX — a bare mention in this body also moves the card in Linear (In Progress when the PR opens, In Review when it merges). Do not name cards this PR is not about. -->
+## Verification
+<!-- The commands you ran and the last lines they printed. For a UI change, a screenshot.
+     A reader must be able to check it: "all tests pass" alone is not evidence. -->
 
-## Test plan
-<!-- What was run, against which environment. Screenshots for UI changes. -->
+## Not verified
+<!-- What you did not check and why, or "Nothing". -->
